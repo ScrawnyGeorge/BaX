@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Virtuální místnost internetu",
+  "version": "1.0",
+  "permissions": ["tabs", "storage"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["main.js"]
+    }
+  ]
+}
